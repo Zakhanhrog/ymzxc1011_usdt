@@ -1,0 +1,17 @@
+﻿后台
+域名/admin
+账号ymfxzcom  密码123456
+前端
+账号18888888888密码18888888888
+/core/.env数据库修改
+
+
+测试环境：Linux系统CentOS7.6、宝塔面板、Nginx、PHP8.1、MySQL5.7，伪静态选择laravel5，建议开启SSL
+放跨站需要关闭
+文件权限777
+伪静态
+location / {
+    try_files $uri $uri/ /index.php?$query_string;
+}
+
+找不到数据库修改直接添加数据库账号密码用户名都是 cse224

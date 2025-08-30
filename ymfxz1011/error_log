@@ -1,0 +1,202 @@
+[16-May-2024 02:25:02 Asia/Karachi] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/techtre5/5gtower.xyz/v6/core/app/Http/Helpers/helpers.php on line 557
+[16-May-2024 22:53:48 Asia/Karachi] PHP Fatal error:  Uncaught Symfony\Component\Routing\Exception\RouteNotFoundException: Route [home] not defined. in /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:444
+Stack trace:
+#0 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(739): Illuminate\Routing\UrlGenerator->route()
+#1 /home/upagexy3/ye-sundemoweb.pro/trade/core/storage/framework/views/b63ee3980c5799642ca0f6f94d8e68307a7b0e49.php(42): route()
+#2 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(107): require('/home/upagexy3/...')
+#3 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(108): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#4 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(58): Illuminate\Filesystem\Filesystem->getRequire()
+#5 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(61): Illuminate\View\Engines\PhpEngine->evaluatePath()
+#6 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/facade/ignition/src/Views/Engines/CompilerEngine.php(37): Illuminate\View\Engines\CompilerEngine->get()
+#7 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(139): Facade\Ignition\Views\Engines\CompilerEngine->get()
+#8 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(122): Illuminate\View\View->getContents()
+#9 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(91): Illuminate\View\View->renderContents()
+#10 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(69): Illuminate\View\View->render()
+#11 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(35): Illuminate\Http\Response->setContent()
+#12 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(55): Illuminate\Http\Response->__construct()
+#13 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(85): Illuminate\Routing\ResponseFactory->make()
+#14 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(585): Illuminate\Routing\ResponseFactory->view()
+#15 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(490): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#16 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(356): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(173): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 {main}
+
+Next Facade\Ignition\Exceptions\ViewException: Route [home] not defined. (View: /home/upagexy3/ye-sundemoweb.pro/trade/core/resources/views/errors/500.blade.php) in /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:444
+Stack trace:
+#0 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(739): Illuminate\Routing\UrlGenerator->route()
+#1 /home/upagexy3/ye-sundemoweb.pro/trade/core/resources/views/errors/500.blade.php(43): route()
+#2 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(107): require('/home/upagexy3/...')
+#3 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(108): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#4 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(58): Illuminate\Filesystem\Filesystem->getRequire()
+#5 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(61): Illuminate\View\Engines\PhpEngine->evaluatePath()
+#6 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/facade/ignition/src/Views/Engines/CompilerEngine.php(37): Illuminate\View\Engines\CompilerEngine->get()
+#7 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(139): Facade\Ignition\Views\Engines\CompilerEngine->get()
+#8 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(122): Illuminate\View\View->getContents()
+#9 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(91): Illuminate\View\View->renderContents()
+#10 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(69): Illuminate\View\View->render()
+#11 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(35): Illuminate\Http\Response->setContent()
+#12 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(55): Illuminate\Http\Response->__construct()
+#13 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(85): Illuminate\Routing\ResponseFactory->make()
+#14 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(585): Illuminate\Routing\ResponseFactory->view()
+#15 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(490): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#16 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(356): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(173): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 {main}
+  thrown in /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php on line 444
+[16-May-2024 22:54:15 Asia/Karachi] PHP Fatal error:  Uncaught Symfony\Component\Routing\Exception\RouteNotFoundException: Route [home] not defined. in /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:444
+Stack trace:
+#0 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(739): Illuminate\Routing\UrlGenerator->route()
+#1 /home/upagexy3/ye-sundemoweb.pro/trade/core/storage/framework/views/b63ee3980c5799642ca0f6f94d8e68307a7b0e49.php(42): route()
+#2 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(107): require('/home/upagexy3/...')
+#3 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(108): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#4 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(58): Illuminate\Filesystem\Filesystem->getRequire()
+#5 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(61): Illuminate\View\Engines\PhpEngine->evaluatePath()
+#6 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/facade/ignition/src/Views/Engines/CompilerEngine.php(37): Illuminate\View\Engines\CompilerEngine->get()
+#7 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(139): Facade\Ignition\Views\Engines\CompilerEngine->get()
+#8 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(122): Illuminate\View\View->getContents()
+#9 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(91): Illuminate\View\View->renderContents()
+#10 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(69): Illuminate\View\View->render()
+#11 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(35): Illuminate\Http\Response->setContent()
+#12 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(55): Illuminate\Http\Response->__construct()
+#13 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(85): Illuminate\Routing\ResponseFactory->make()
+#14 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(585): Illuminate\Routing\ResponseFactory->view()
+#15 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(490): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#16 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(356): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(173): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 {main}
+
+Next Facade\Ignition\Exceptions\ViewException: Route [home] not defined. (View: /home/upagexy3/ye-sundemoweb.pro/trade/core/resources/views/errors/500.blade.php) in /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:444
+Stack trace:
+#0 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(739): Illuminate\Routing\UrlGenerator->route()
+#1 /home/upagexy3/ye-sundemoweb.pro/trade/core/resources/views/errors/500.blade.php(43): route()
+#2 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(107): require('/home/upagexy3/...')
+#3 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(108): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#4 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(58): Illuminate\Filesystem\Filesystem->getRequire()
+#5 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(61): Illuminate\View\Engines\PhpEngine->evaluatePath()
+#6 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/facade/ignition/src/Views/Engines/CompilerEngine.php(37): Illuminate\View\Engines\CompilerEngine->get()
+#7 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(139): Facade\Ignition\Views\Engines\CompilerEngine->get()
+#8 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(122): Illuminate\View\View->getContents()
+#9 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/View/View.php(91): Illuminate\View\View->renderContents()
+#10 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(69): Illuminate\View\View->render()
+#11 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(35): Illuminate\Http\Response->setContent()
+#12 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(55): Illuminate\Http\Response->__construct()
+#13 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(85): Illuminate\Routing\ResponseFactory->make()
+#14 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(585): Illuminate\Routing\ResponseFactory->view()
+#15 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(490): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#16 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(356): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(173): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 {main}
+  thrown in /home/upagexy3/ye-sundemoweb.pro/trade/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php on line 444
+[16-May-2024 23:05:16 Asia/Karachi] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/upagexy3/ye-sundemoweb.pro/trade/core/app/Http/Helpers/helpers.php on line 557
+[17-May-2024 00:28:03 Asia/Karachi] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/upagexy3/ye-sundemoweb.pro/trade/core/app/Http/Helpers/helpers.php on line 557
+[17-May-2024 00:47:48 Asia/Karachi] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/upagexy3/ye-sundemoweb.pro/trade/core/app/Http/Helpers/helpers.php on line 557
+[17-May-2024 14:10:32 Asia/Karachi] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/upagexy3/ye-sundemoweb.pro/trade/core/app/Http/Helpers/helpers.php on line 557
+[17-May-2024 14:11:06 Asia/Karachi] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/upagexy3/ye-sundemoweb.pro/trade/core/app/Http/Helpers/helpers.php on line 557
+[17-May-2024 14:57:18 Asia/Karachi] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/upagexy3/ye-sundemoweb.pro/trade/core/app/Http/Helpers/helpers.php on line 557
+[18-May-2024 09:27:38 Asia/Karachi] PHP Fatal error:  Uncaught Symfony\Component\Routing\Exception\RouteNotFoundException: Route [home] not defined. in /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:444
+Stack trace:
+#0 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(739): Illuminate\Routing\UrlGenerator->route()
+#1 /home/demo2024/lkk.demo2024.shop/core/storage/framework/views/79e711e147ae85ac6034ab917d72990ab4056582.php(42): route()
+#2 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(107): require('/home/demo2024/...')
+#3 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(108): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#4 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(58): Illuminate\Filesystem\Filesystem->getRequire()
+#5 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(61): Illuminate\View\Engines\PhpEngine->evaluatePath()
+#6 /home/demo2024/lkk.demo2024.shop/core/vendor/facade/ignition/src/Views/Engines/CompilerEngine.php(37): Illuminate\View\Engines\CompilerEngine->get()
+#7 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(139): Facade\Ignition\Views\Engines\CompilerEngine->get()
+#8 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(122): Illuminate\View\View->getContents()
+#9 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(91): Illuminate\View\View->renderContents()
+#10 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(69): Illuminate\View\View->render()
+#11 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(35): Illuminate\Http\Response->setContent()
+#12 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(55): Illuminate\Http\Response->__construct()
+#13 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(85): Illuminate\Routing\ResponseFactory->make()
+#14 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(585): Illuminate\Routing\ResponseFactory->view()
+#15 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(490): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#16 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(356): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(173): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 {main}
+
+Next Facade\Ignition\Exceptions\ViewException: Route [home] not defined. (View: /home/demo2024/lkk.demo2024.shop/core/resources/views/errors/500.blade.php) in /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:444
+Stack trace:
+#0 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(739): Illuminate\Routing\UrlGenerator->route()
+#1 /home/demo2024/lkk.demo2024.shop/core/resources/views/errors/500.blade.php(43): route()
+#2 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(107): require('/home/demo2024/...')
+#3 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(108): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#4 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(58): Illuminate\Filesystem\Filesystem->getRequire()
+#5 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(61): Illuminate\View\Engines\PhpEngine->evaluatePath()
+#6 /home/demo2024/lkk.demo2024.shop/core/vendor/facade/ignition/src/Views/Engines/CompilerEngine.php(37): Illuminate\View\Engines\CompilerEngine->get()
+#7 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(139): Facade\Ignition\Views\Engines\CompilerEngine->get()
+#8 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(122): Illuminate\View\View->getContents()
+#9 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(91): Illuminate\View\View->renderContents()
+#10 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(69): Illuminate\View\View->render()
+#11 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(35): Illuminate\Http\Response->setContent()
+#12 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(55): Illuminate\Http\Response->__construct()
+#13 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(85): Illuminate\Routing\ResponseFactory->make()
+#14 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(585): Illuminate\Routing\ResponseFactory->view()
+#15 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(490): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#16 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(356): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(173): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 {main}
+  thrown in /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php on line 444
+[18-May-2024 09:27:38 Asia/Karachi] PHP Fatal error:  Uncaught Symfony\Component\Routing\Exception\RouteNotFoundException: Route [home] not defined. in /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:444
+Stack trace:
+#0 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(739): Illuminate\Routing\UrlGenerator->route()
+#1 /home/demo2024/lkk.demo2024.shop/core/storage/framework/views/79e711e147ae85ac6034ab917d72990ab4056582.php(42): route()
+#2 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(107): require('/home/demo2024/...')
+#3 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(108): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#4 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(58): Illuminate\Filesystem\Filesystem->getRequire()
+#5 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(61): Illuminate\View\Engines\PhpEngine->evaluatePath()
+#6 /home/demo2024/lkk.demo2024.shop/core/vendor/facade/ignition/src/Views/Engines/CompilerEngine.php(37): Illuminate\View\Engines\CompilerEngine->get()
+#7 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(139): Facade\Ignition\Views\Engines\CompilerEngine->get()
+#8 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(122): Illuminate\View\View->getContents()
+#9 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(91): Illuminate\View\View->renderContents()
+#10 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(69): Illuminate\View\View->render()
+#11 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(35): Illuminate\Http\Response->setContent()
+#12 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(55): Illuminate\Http\Response->__construct()
+#13 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(85): Illuminate\Routing\ResponseFactory->make()
+#14 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(585): Illuminate\Routing\ResponseFactory->view()
+#15 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(490): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#16 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(356): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(173): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 {main}
+
+Next Facade\Ignition\Exceptions\ViewException: Route [home] not defined. (View: /home/demo2024/lkk.demo2024.shop/core/resources/views/errors/500.blade.php) in /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:444
+Stack trace:
+#0 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(739): Illuminate\Routing\UrlGenerator->route()
+#1 /home/demo2024/lkk.demo2024.shop/core/resources/views/errors/500.blade.php(43): route()
+#2 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(107): require('/home/demo2024/...')
+#3 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(108): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#4 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(58): Illuminate\Filesystem\Filesystem->getRequire()
+#5 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(61): Illuminate\View\Engines\PhpEngine->evaluatePath()
+#6 /home/demo2024/lkk.demo2024.shop/core/vendor/facade/ignition/src/Views/Engines/CompilerEngine.php(37): Illuminate\View\Engines\CompilerEngine->get()
+#7 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(139): Facade\Ignition\Views\Engines\CompilerEngine->get()
+#8 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(122): Illuminate\View\View->getContents()
+#9 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/View/View.php(91): Illuminate\View\View->renderContents()
+#10 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(69): Illuminate\View\View->render()
+#11 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Http/Response.php(35): Illuminate\Http\Response->setContent()
+#12 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(55): Illuminate\Http\Response->__construct()
+#13 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(85): Illuminate\Routing\ResponseFactory->make()
+#14 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(585): Illuminate\Routing\ResponseFactory->view()
+#15 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(490): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#16 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(356): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(173): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 {main}
+  thrown in /home/demo2024/lkk.demo2024.shop/core/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php on line 444
+[18-May-2024 12:12:48 Asia/Karachi] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/demo2024/lkk.demo2024.shop/core/app/Http/Helpers/helpers.php on line 557
+[18-May-2024 13:25:18 Asia/Karachi] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/demo2024/lkk.demo2024.shop/core/app/Http/Helpers/helpers.php on line 558
+[18-May-2024 17:19:39 Asia/Karachi] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/demo2024/lkk.demo2024.shop/core/app/Http/Helpers/helpers.php on line 557
